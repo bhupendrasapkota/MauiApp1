@@ -1,0 +1,16 @@
+@page "/profile"
+
+<h2>Student Profile</h2>
+
+<img src="@photoPath" alt="Student Photo" width="200" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
+
+@code {
+    string photoPath = "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300";
+    string studentName = "Student Name";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}

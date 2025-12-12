@@ -1,0 +1,8 @@
+wwwroot\app.css
+wwwroot\images\Screenshot 2025-12-12 083428.png
+wwwroot\index.html
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\images\Screenshot 2025-12-12 083515.png
+C:\Users\bhupe\.nuget\packages\microsoft.aspnetcore.components.webview\10.0.0\build\..\staticwebassets\blazor.webview.js
+C:\Users\bhupe\.nuget\packages\microsoft.aspnetcore.components.webview\10.0.0\build\..\staticwebassets\blazor.modules.json

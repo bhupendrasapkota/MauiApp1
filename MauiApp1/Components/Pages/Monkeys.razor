@@ -1,0 +1,55 @@
+@page "/monkeys"
+
+<h2>Dogs List</h2>
+
+@if (dogs.Count == 0)
+{
+    <p>No dogs found</p>
+}
+else
+{
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+        @foreach (var d in dogs)
+        {
+            <div style="
+                border: 1px solid #ccc;
+                padding: 15px;
+                border-radius: 10px;
+                max-width: 350px;">
+                
+                <img src="@d.Image" alt="@d.Name" width="300" />
+
+                <h3>@d.Name</h3>
+                <p><strong>Breed:</strong> @d.Breed</p>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    public class Dog
+    {
+        public string Name { get; set; }
+        public string Breed { get; set; }
+        public string Image { get; set; }
+    }
+
+    List<Dog> dogs = new()
+    {
+        new Dog {
+            Name = "Max",
+            Breed = "Golden Retriever",
+            Image = "https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=400"
+        },
+        new Dog {
+            Name = "Bella",
+            Breed = "German Shepherd",
+            Image = "https://images.unsplash.com/photo-1568572933382-74d440642117?w=400"
+        },
+        new Dog {
+            Name = "Charlie",
+            Breed = "Labrador",
+            Image = "https://images.unsplash.com/photo-1529429617124-95b109e86bb8?w=400"
+        }
+    };
+}
